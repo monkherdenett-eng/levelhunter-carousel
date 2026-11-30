@@ -1511,6 +1511,18 @@
    ]
   },
   {
+   "id": "DR09",
+   "type": "reel",
+   "date": "2026-12-25",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Одоо хаавал хэд болохыг нүдээрээ тооцдог уу? Дэвтрийн хэрэгсэл хэсгийн тооцоолуур орох, гарах үнэ, лотоор шууд бодно. Бүрэн үнэгүй. Энгийн тооцоо, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/60c490135421f1ec21bc1511e76adabb9734ea44/devterfx/2026-12/reels/DR09.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/60c490135421f1ec21bc1511e76adabb9734ea44/devterfx/2026-12/reels/DR09.jpg",
+   "bytes": 11176805
+  },
+  {
    "id": "DC10",
    "type": "carousel",
    "date": "2026-12-26",
