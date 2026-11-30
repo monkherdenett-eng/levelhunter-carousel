@@ -1726,6 +1726,18 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ab3d109bd5d2b1bd9cc6f8272880a02143c8eabe/devterfx/2026-12/c/DC16/7.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ab3d109bd5d2b1bd9cc6f8272880a02143c8eabe/devterfx/2026-12/c/DC16/8.jpg"
    ]
+  },
+  {
+   "id": "DR16",
+   "type": "reel",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Өдрийн графикт зурсан шугам минутын график дээр хэрэггүй болоод байна уу? Дэвтэр дээр зураг бүр аль графикт харагдахыг сонгож болно. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/b78d3d8b976e72b48ee6d478db0d4199306d9310/devterfx/2026-12/reels/DR16.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/b78d3d8b976e72b48ee6d478db0d4199306d9310/devterfx/2026-12/reels/DR16.jpg",
+   "bytes": 12349942
   }
  ],
  "generated": "2026-11-16T15:47:53.504Z"
