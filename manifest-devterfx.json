@@ -1480,6 +1480,18 @@
    ]
   },
   {
+   "id": "DR08",
+   "type": "reel",
+   "date": "2026-12-24",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Индикатор юу гэсэн үг болохыг мэдэхгүй байна уу? Дэвтэр дээр хорин есөн индикатор бүрт монгол заавар видео бий. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f5ee027dcd424647de869b7ca141b81c5e07bc16/devterfx/2026-12/reels/DR08.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f5ee027dcd424647de869b7ca141b81c5e07bc16/devterfx/2026-12/reels/DR08.jpg",
+   "bytes": 12406380
+  },
+  {
    "id": "DC09",
    "type": "carousel",
    "date": "2026-12-25",
