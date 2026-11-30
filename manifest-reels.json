@@ -1536,6 +1536,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d2def14a4facec8305486452d9f52c635603b11/2026-12/reels/mn-MR14.jpg",
    "bytes": 11575372,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR15",
+   "title": "Үнийн цоорхой нөхөгдлөө",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-18",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Гурван лааны дунд хоёр лаа огтлолцоогүй хэсгийг үнийн цоорхой (FVG) гэнэ. Үнэ тэнд эргэж ирж магадгүй ч лавтай биш. Дэвтэр дээр чартын «Түвшний зураглал»-д FVG давхарга бэлэн, бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd5819bac5e287611265168fbc3974dc6c5df0da/2026-12/reels/mn-MR15.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd5819bac5e287611265168fbc3974dc6c5df0da/2026-12/reels/mn-MR15.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd5819bac5e287611265168fbc3974dc6c5df0da/2026-12/reels/mn-MR15.jpg",
+   "bytes": 11375853,
+   "version": "v1"
   }
  ],
  "skipped": [
