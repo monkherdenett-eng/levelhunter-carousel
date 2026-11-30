@@ -1556,6 +1556,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd5819bac5e287611265168fbc3974dc6c5df0da/2026-12/reels/mn-MR15.jpg",
    "bytes": 11375853,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR16",
+   "title": "Replay-г хурдасгаж болно",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-19",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Replay дээр лаа гүйхийг хүлээж суух хэрэггүй. Хурдыг нь сонгож, хүссэн үедээ зогсоогоод бодож болно. Дэвтэр дээр бүрэн үнэгүй. Жишээ өгөгдөл, бодит арилжаа биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f03f12ac09fbf1a24fa4eeadc5adea4e40944c24/2026-12/reels/mn-MR16.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f03f12ac09fbf1a24fa4eeadc5adea4e40944c24/2026-12/reels/mn-MR16.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f03f12ac09fbf1a24fa4eeadc5adea4e40944c24/2026-12/reels/mn-MR16.jpg",
+   "bytes": 9197211,
+   "version": "v1"
   }
  ],
  "skipped": [
