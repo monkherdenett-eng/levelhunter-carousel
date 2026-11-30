@@ -1666,6 +1666,18 @@
    ]
   },
   {
+   "id": "DR14",
+   "type": "reel",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Нээлттэй гэрээний тоо өсөх нь зах зээлд шинэ оролцогч орж байгааг сануулдаг ч чиглэлийг хэлдэггүй. Дэвтэр дээр чартын Ордер флоу хэсэгт CFTC-ийн долоо хоног тутмын Open interest бий (фьючерсийн мэдээлэл). Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7063147ce06463b537e8a4a251d935df5b2ea138/devterfx/2026-12/reels/DR14.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7063147ce06463b537e8a4a251d935df5b2ea138/devterfx/2026-12/reels/DR14.jpg",
+   "bytes": 9952226
+  },
+  {
    "id": "DC15",
    "type": "carousel",
    "date": "2026-12-31",
