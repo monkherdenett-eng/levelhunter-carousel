@@ -1604,6 +1604,18 @@
    ]
   },
   {
+   "id": "DR12",
+   "type": "reel",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Нэг долларыг хэдээр авдгийг банк бүрээс асууж ядардаг уу? Дэвтрийн хөрвүүлэгч дүнг шууд төгрөгөөр харуулна. Банкны ханш биш, дундаж ханш. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f6ab777058a7d8b434bf73415521f5d941b45ad2/devterfx/2026-12/reels/DR12.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f6ab777058a7d8b434bf73415521f5d941b45ad2/devterfx/2026-12/reels/DR12.jpg",
+   "bytes": 11085507
+  },
+  {
    "id": "DC13",
    "type": "carousel",
    "date": "2026-12-29",
