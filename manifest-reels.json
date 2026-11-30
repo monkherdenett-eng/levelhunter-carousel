@@ -1378,6 +1378,26 @@
    "version": "v1"
   },
   {
+   "id": "mn-MR07",
+   "title": "Stochastic хэт өндөр — зарах уу?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-10",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Stochastic ерэн хэтэрсэн ч автоматаар «зарна» гэсэн үг биш. Хоёр шугамын огтлолтыг өндөр эсвэл нам бүсэд нь хар. Дэвтэр дээр индикатор бэлэн, бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a05082dc04bfa3b25169233fb3077bc81f25b325/2026-12/reels/mn-MR07.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a05082dc04bfa3b25169233fb3077bc81f25b325/2026-12/reels/mn-MR07.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a05082dc04bfa3b25169233fb3077bc81f25b325/2026-12/reels/mn-MR07.jpg",
+   "bytes": 11510994,
+   "version": "v1"
+  },
+  {
    "id": "mn-MR08",
    "title": "Pending захиалгаа бектест дээр тавьж болдог",
    "section": "DEVTER ХЭРЭГСЭЛ",
