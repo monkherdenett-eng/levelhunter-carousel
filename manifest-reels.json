@@ -1816,6 +1816,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/644acdc792bac42be7027b979a7a581176c0d32d/2026-12/reels/mn-MR28.jpg",
    "bytes": 9799462,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR29",
+   "title": "Үнэ долгион шиг хөдөлдөг гэж үү?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2027-01-01",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Эллиотт долгион гэдэг нь үнийг таван түлхэц, гурван засвар гэж харах нэг арга. Хүн бүр өөрөөр тоолдог тул лавтай гэсэн үг биш. Дэвтэр дээр чартын «Хэв маяг» хэсэгт Эллиоттын хэрэгслээр цэгээ тавьж зурна. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/be8c91da1d3d8d91d066b80b0d39821cef6df1a6/2026-12/reels/mn-MR29.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/be8c91da1d3d8d91d066b80b0d39821cef6df1a6/2026-12/reels/mn-MR29.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/be8c91da1d3d8d91d066b80b0d39821cef6df1a6/2026-12/reels/mn-MR29.jpg",
+   "bytes": 17575558,
+   "version": "v1"
   }
  ],
  "skipped": [
