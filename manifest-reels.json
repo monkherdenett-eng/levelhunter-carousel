@@ -1336,6 +1336,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/fa1a80d3ddaec112427128aa736f5cd45c29a4e5/2026-12/reels/mn-MR04.jpg",
    "bytes": 12800007,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR05",
+   "title": "Стоп арван пип — шууд цохигдлоо!",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-08",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Стопоо «арван пип» гэж таагаад тавьдаг уу? Зах зээл бүрийн хэлбэлзэл өөр. ATR дундаж хэлбэлзлийг харуулдаг тул стопоо түүнтэй харьцуулж тавина. Дэвтэр дээр бүрэн үнэгүй. Тоо нь жишээ, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e1885538053ce8d89a0c6189952b7b1a2d668b81/2026-12/reels/mn-MR05.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e1885538053ce8d89a0c6189952b7b1a2d668b81/2026-12/reels/mn-MR05.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e1885538053ce8d89a0c6189952b7b1a2d668b81/2026-12/reels/mn-MR05.jpg",
+   "bytes": 11502880,
+   "version": "v1"
   }
  ],
  "skipped": [
