@@ -1596,6 +1596,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ce10566bb7d83f0e69ebd41651972919a43a2d40/2026-12/reels/mn-MR17.jpg",
    "bytes": 13771384,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR18",
+   "title": "Доллартай холбоотой мэдээ л хэрэгтэй",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-21",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Өдөрт хорин мэдээ гарахад алтанд хамаатайг нь л харъя гэвэл валютаар шүү. Дэвтрийн мэдээний хэсэгт валютаар шүүнэ. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/bcf672a4fa477daf75ea3e47737569b2df9ce793/2026-12/reels/mn-MR18.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/bcf672a4fa477daf75ea3e47737569b2df9ce793/2026-12/reels/mn-MR18.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/bcf672a4fa477daf75ea3e47737569b2df9ce793/2026-12/reels/mn-MR18.jpg",
+   "bytes": 11011541,
+   "version": "v1"
   }
  ],
  "skipped": [
