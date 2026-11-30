@@ -1635,6 +1635,18 @@
    ]
   },
   {
+   "id": "DR13",
+   "type": "reel",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Чеклист дээрх нөхцөл бүр үнэхээр ажилладаг уу? Дэвтрийн «Стратеги бүрийн үнэлгээ» нөхцөл бүрийг арилжааны үр дүнтэй харьцуулна. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dc5f9c7fe9e6988632fbe2db31c3e7a9af6583dd/devterfx/2026-12/reels/DR13.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dc5f9c7fe9e6988632fbe2db31c3e7a9af6583dd/devterfx/2026-12/reels/DR13.jpg",
+   "bytes": 13278617
+  },
+  {
    "id": "DC14",
    "type": "carousel",
    "date": "2026-12-30",
