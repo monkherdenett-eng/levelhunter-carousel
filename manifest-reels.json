@@ -1776,6 +1776,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/5957b3908e92f17be1a6f8defea9f8088f6d11fa/2026-12/reels/mn-MR26.jpg",
    "bytes": 11360263,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR27",
+   "title": "Эхлэхэд хаанаас эхлэхээ мэдэхгүй байна уу?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-30",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Шинээр орж ирээд хаанаас эхлэхээ мэдэхгүй байна уу? Дэвтрийн самбар эхний гурван алхмыг нэрлэж, хийсэн алхмыг өөрөө таньж тэмдэглэнэ. Бүрэн үнэгүй. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/38c0878cd71550fc72ecc8e39945264ca4d586e2/2026-12/reels/mn-MR27.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/38c0878cd71550fc72ecc8e39945264ca4d586e2/2026-12/reels/mn-MR27.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/38c0878cd71550fc72ecc8e39945264ca4d586e2/2026-12/reels/mn-MR27.jpg",
+   "bytes": 10980179,
+   "version": "v1"
   }
  ],
  "skipped": [
