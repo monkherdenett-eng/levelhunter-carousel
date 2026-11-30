@@ -1356,6 +1356,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e1885538053ce8d89a0c6189952b7b1a2d668b81/2026-12/reels/mn-MR05.jpg",
    "bytes": 11502880,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR06",
+   "title": "1 грамм мөнгө хэдэн төгрөг вэ?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-09",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Алт, мөнгөний грамм хэд төгрөг болохыг мэдэх гэж олон сайт гүйдэг үү? Дэвтрийн хөрвүүлэгч нэг грамм мөнгө, нэг грамм алт, нэг долларыг төгрөгөөр харуулна. Бүрэн үнэгүй. Тооцоолол, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/11f7419d5283eddc99a974b56d29c6e0025f354b/2026-12/reels/mn-MR06.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/11f7419d5283eddc99a974b56d29c6e0025f354b/2026-12/reels/mn-MR06.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/11f7419d5283eddc99a974b56d29c6e0025f354b/2026-12/reels/mn-MR06.jpg",
+   "bytes": 10524324,
+   "version": "v1"
   }
  ],
  "skipped": [
