@@ -1796,6 +1796,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/38c0878cd71550fc72ecc8e39945264ca4d586e2/2026-12/reels/mn-MR27.jpg",
    "bytes": 10980179,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR28",
+   "title": "Евро доллар дээр нэг пипс хэд вэ?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-31",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Нэг пипс хэд болохыг хос бүр дээр тааж байна уу? Дэвтрийн хэрэгсэл хэсэгт хосоо, лотоо оруулахад нэг пипсийн үнэ шууд гарна. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/644acdc792bac42be7027b979a7a581176c0d32d/2026-12/reels/mn-MR28.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/644acdc792bac42be7027b979a7a581176c0d32d/2026-12/reels/mn-MR28.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/644acdc792bac42be7027b979a7a581176c0d32d/2026-12/reels/mn-MR28.jpg",
+   "bytes": 9799462,
+   "version": "v1"
   }
  ],
  "skipped": [
