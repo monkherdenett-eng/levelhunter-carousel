@@ -1356,6 +1356,18 @@
    ]
   },
   {
+   "id": "DR04",
+   "type": "reel",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Өдөр бүр нэг л арилжаагаа тэмдэглэхэд цуваа нэмэгдэнэ. Тасарвал дахин эхэлнэ. Дэвтэр дээр бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f5d661a8d0e13ae215862f4196fd57715b4b53c1/devterfx/2026-12/reels/DR04.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f5d661a8d0e13ae215862f4196fd57715b4b53c1/devterfx/2026-12/reels/DR04.jpg",
+   "bytes": 9862678
+  },
+  {
    "id": "DC05",
    "type": "carousel",
    "date": "2026-12-21",
