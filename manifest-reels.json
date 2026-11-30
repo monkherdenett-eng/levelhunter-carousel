@@ -1516,6 +1516,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/691c0bbf38258468bcba0788437d38c895c7c8b5/2026-12/reels/mn-MR13.jpg",
    "bytes": 10050294,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR14",
+   "title": "Gann гэж юу вэ, өвөө?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-17",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Ганн хэрэгсэл нэг цэгээс налуу шугамууд татаж үнэ ба цагийн хамаарлыг харуулдаг. Энэ нь зөвхөн нэг харах өнцөг. Дэвтэр дээр бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d2def14a4facec8305486452d9f52c635603b11/2026-12/reels/mn-MR14.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d2def14a4facec8305486452d9f52c635603b11/2026-12/reels/mn-MR14.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d2def14a4facec8305486452d9f52c635603b11/2026-12/reels/mn-MR14.jpg",
+   "bytes": 11575372,
+   "version": "v1"
   }
  ],
  "skipped": [
