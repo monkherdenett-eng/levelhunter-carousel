@@ -1418,6 +1418,18 @@
    ]
   },
   {
+   "id": "DR06",
+   "type": "reel",
+   "date": "2026-12-22",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Сард нэг хувь нэмбэл жилд хэд болох вэ? Нийлмэл өсөлтийг тооцоолуураар төсөөл. Энэ нь амлалт биш, зөвхөн тооцоо. Дэвтрийн хэрэгсэл хэсэгт бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d53475bad841a61169dd6f35ebbf3b548840cc34/devterfx/2026-12/reels/DR06.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d53475bad841a61169dd6f35ebbf3b548840cc34/devterfx/2026-12/reels/DR06.jpg",
+   "bytes": 14119362
+  },
+  {
    "id": "DC07",
    "type": "carousel",
    "date": "2026-12-23",
