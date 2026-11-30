@@ -1636,6 +1636,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/29174c8406aa61b17a0f0152f1f563708ed5ff17/2026-12/reels/mn-MR19.jpg",
    "bytes": 11853428,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR20",
+   "title": "Туршилтын дүнг файл болгож татах",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-23",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Туршилтын дүнг гараар эксел рүү бичдэг үү? Дэвтрийн тайлан дээрх татах товчоор нэг файл болгоод аваарай. Бүрэн үнэгүй. Жишээ өгөгдөл, бодит арилжаа биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9fb805f3b6dd257df918f393dd7d1df88073963f/2026-12/reels/mn-MR20.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9fb805f3b6dd257df918f393dd7d1df88073963f/2026-12/reels/mn-MR20.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9fb805f3b6dd257df918f393dd7d1df88073963f/2026-12/reels/mn-MR20.jpg",
+   "bytes": 11620329,
+   "version": "v1"
   }
  ],
  "skipped": [
