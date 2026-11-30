@@ -1542,6 +1542,18 @@
    ]
   },
   {
+   "id": "DR10",
+   "type": "reel",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Фибоначчийн түвшин бүгдийг нь харуулах албагүй. Дэвтэр дээр түвшин бүрийг асааж унтрааж, өнгийг нь солино. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c657bd6c2d9c6333f98c97a0d0f879543ffcd3da/devterfx/2026-12/reels/DR10.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c657bd6c2d9c6333f98c97a0d0f879543ffcd3da/devterfx/2026-12/reels/DR10.jpg",
+   "bytes": 12503087
+  },
+  {
    "id": "DC11",
    "type": "carousel",
    "date": "2026-12-27",
