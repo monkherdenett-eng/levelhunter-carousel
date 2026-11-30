@@ -1616,6 +1616,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/bcf672a4fa477daf75ea3e47737569b2df9ce793/2026-12/reels/mn-MR18.jpg",
    "bytes": 11011541,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR19",
+   "title": "Тренд дээшээ юу, доошоо юу?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-22",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Тренд дээшээ юу, доошоо юу гэдгийг нүдээрээ таадаг уу? Дэвтэр дээр чартын «Түвшний зураглал»-ын Тренд давхарга өсөх, буурах, хажуу тийш чигийг өнгөөр нь харуулна. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/29174c8406aa61b17a0f0152f1f563708ed5ff17/2026-12/reels/mn-MR19.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/29174c8406aa61b17a0f0152f1f563708ed5ff17/2026-12/reels/mn-MR19.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/29174c8406aa61b17a0f0152f1f563708ed5ff17/2026-12/reels/mn-MR19.jpg",
+   "bytes": 11853428,
+   "version": "v1"
   }
  ],
  "skipped": [
