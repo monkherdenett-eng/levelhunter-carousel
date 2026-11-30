@@ -1416,6 +1416,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/2ac350ed189ea69ec27e01132d6cd8126a9d549a/2026-12/reels/mn-MR08.jpg",
    "bytes": 11999361,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR09",
+   "title": "ADX өссөн — тренд хүчтэй үү?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-12",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Тренд хүчтэй юм шиг харагдаж байна уу? ADX чиглэлийг биш, трендийн хүчийг хэлдэг. Дэвтэр дээр ADX ба DMI индикатор бэлэн. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9b01fc9d75cdce41c34c31ead94909baa38144ac/2026-12/reels/mn-MR09.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9b01fc9d75cdce41c34c31ead94909baa38144ac/2026-12/reels/mn-MR09.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9b01fc9d75cdce41c34c31ead94909baa38144ac/2026-12/reels/mn-MR09.jpg",
+   "bytes": 11578967,
+   "version": "v1"
   }
  ],
  "skipped": [
