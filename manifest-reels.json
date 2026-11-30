@@ -1476,6 +1476,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a15cf7068d5bd2fedca484bc3d3be133329c1859/2026-12/reels/mn-MR11.jpg",
    "bytes": 11521327,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR12",
+   "title": "VWAP руу үнэ буцлаа",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-15",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Үнэ өдрийн дундаж үнэ рүүгээ буцсан уу? VWAP нь их арилжаатай үнэд илүү жин өгсөн дундаж. Дэвтэр дээр индикатор бэлэн, бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd3ea0f817f54e3200805f2431ea012a1475b907/2026-12/reels/mn-MR12.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd3ea0f817f54e3200805f2431ea012a1475b907/2026-12/reels/mn-MR12.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd3ea0f817f54e3200805f2431ea012a1475b907/2026-12/reels/mn-MR12.jpg",
+   "bytes": 11471481,
+   "version": "v1"
   }
  ],
  "skipped": [
