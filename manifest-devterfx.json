@@ -1325,6 +1325,18 @@
    ]
   },
   {
+   "id": "DR03",
+   "type": "reel",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Лотоо нэмэхээсээ өмнө данс хэдэн пипсээр хаагдахыг мэднэ үү? Дэвтрийн хэрэгсэл хэсгийн маржин, хөшүүргийн тооцоолуур Stop out хүртэлх зайг пипсээр харуулна. Бүрэн үнэгүй. Энгийн тооцоо, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d8b3e2a371d58c958b468a3a698dd57e2ee9ba7/devterfx/2026-12/reels/DR03.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6d8b3e2a371d58c958b468a3a698dd57e2ee9ba7/devterfx/2026-12/reels/DR03.jpg",
+   "bytes": 13804560
+  },
+  {
    "id": "DC04",
    "type": "carousel",
    "date": "2026-12-20",
