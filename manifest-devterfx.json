@@ -1294,6 +1294,18 @@
    ]
   },
   {
+   "id": "DR02",
+   "type": "reel",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Толгой ба мөр, гармоник, Гурван түлхэц — загвараа гараар зурж ядардаг уу? Дэвтэр дээр чартын «Хэв маяг» хэрэгсэл бий: цэгээ чарт дээр тавихад загвар нь зурагдана. Загвар бүхэн нэг боломж болохоос лавтай гэсэн үг биш, стопоо заавал тавь. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/19bcabf373a0f4c9eaa923d0603a1589b10478eb/devterfx/2026-12/reels/DR02.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/19bcabf373a0f4c9eaa923d0603a1589b10478eb/devterfx/2026-12/reels/DR02.jpg",
+   "bytes": 13944222
+  },
+  {
    "id": "DC03",
    "type": "carousel",
    "date": "2026-12-19",
