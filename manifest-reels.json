@@ -1576,6 +1576,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/f03f12ac09fbf1a24fa4eeadc5adea4e40944c24/2026-12/reels/mn-MR16.jpg",
    "bytes": 9197211,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR17",
+   "title": "Зах зээл чимээгүй болчихлоо",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-20",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Зах зээл чимээгүй болох үе нь хөдөлгөөний өмнөх шахагдсан үе байж болно. Чиглэлийг нь индикатор хэлэхгүй. Дэвтэр дээр Squeeze Momentum бэлэн, бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ce10566bb7d83f0e69ebd41651972919a43a2d40/2026-12/reels/mn-MR17.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ce10566bb7d83f0e69ebd41651972919a43a2d40/2026-12/reels/mn-MR17.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ce10566bb7d83f0e69ebd41651972919a43a2d40/2026-12/reels/mn-MR17.jpg",
+   "bytes": 13771384,
+   "version": "v1"
   }
  ],
  "skipped": [
