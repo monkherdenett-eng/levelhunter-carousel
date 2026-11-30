@@ -1696,6 +1696,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/1ca9ebaae03aa2c16332f66a8c1422d8c67b6042/2026-12/reels/mn-MR22.jpg",
    "bytes": 12327581,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR23",
+   "title": "Дельта улаан болчихлоо",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-26",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Дельта нь лаа дотор үнэ дээш, доош хэдэн удаа хөдөлснийг тооцоолж, зөрүүг нь харуулдаг. Хэн авч, хэн зарсныг хэлдэггүй, бодит арилжааны хэмжээ биш. Улаан гэдэг нь «заавал буурна» гэсэн үг биш. Дэвтэр дээр чартын Ордер флоу хэсэгт бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/95bf42c30a96f5864d082918f0068bcc5ed1735f/2026-12/reels/mn-MR23.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/95bf42c30a96f5864d082918f0068bcc5ed1735f/2026-12/reels/mn-MR23.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/95bf42c30a96f5864d082918f0068bcc5ed1735f/2026-12/reels/mn-MR23.jpg",
+   "bytes": 13302466,
+   "version": "v1"
   }
  ],
  "skipped": [
