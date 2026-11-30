@@ -1736,6 +1736,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/448ebc77b57da0bca0813260e25af99a4186d4d5/2026-12/reels/mn-MR24.jpg",
    "bytes": 10317565,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR25",
+   "title": "Идэвхтэй лааг тойргоор харах",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-28",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Лаа хаалтаараа л харагддаг. Дэвтэр дээр идэвхийн тойрог ердийнхөөс олон дахин идэвхтэй лааг тойргоор тэмдэглэнэ. Том захиалга биш, зөвхөн хөдөлгөөний тооцоолсон идэвх. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ec093ecd2b2f5c2f3969794e1cc58d051f2bc3d1/2026-12/reels/mn-MR25.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ec093ecd2b2f5c2f3969794e1cc58d051f2bc3d1/2026-12/reels/mn-MR25.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ec093ecd2b2f5c2f3969794e1cc58d051f2bc3d1/2026-12/reels/mn-MR25.jpg",
+   "bytes": 13825068,
+   "version": "v1"
   }
  ],
  "skipped": [
