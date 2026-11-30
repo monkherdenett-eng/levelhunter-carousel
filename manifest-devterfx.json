@@ -1573,6 +1573,18 @@
    ]
   },
   {
+   "id": "DR11",
+   "type": "reel",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Чарт ширтэж байхдаа хэдийг эрсдэлд тавьснаа мартдаг уу? Дэвтэр дээр чартын дээд мөрөнд данс, эрсдэл, нээлттэй байрлал нэг дор харагдана. Бүрэн үнэгүй. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6c03a7b235df8d923efb48e226005fccd20208f4/devterfx/2026-12/reels/DR11.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/6c03a7b235df8d923efb48e226005fccd20208f4/devterfx/2026-12/reels/DR11.jpg",
+   "bytes": 10124702
+  },
+  {
    "id": "DC12",
    "type": "carousel",
    "date": "2026-12-28",
