@@ -1316,6 +1316,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/72fc0b73325c8489b18c46042c85ea0c03628c4b/2026-12/reels/mn-MR03.jpg",
    "bytes": 11256078,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR04",
+   "title": "Нонфарм өнөөдөр байсан юм байна!",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-07",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Том мэдээг мартаад орчихдог уу? Дэвтрийн Дискорд дээрх мэдээний суваг өдөр бүр арван хоёр цагт мэдээний жагсаалтыг Улаанбаатарын цагаар гаргана. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/fa1a80d3ddaec112427128aa736f5cd45c29a4e5/2026-12/reels/mn-MR04.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/fa1a80d3ddaec112427128aa736f5cd45c29a4e5/2026-12/reels/mn-MR04.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/fa1a80d3ddaec112427128aa736f5cd45c29a4e5/2026-12/reels/mn-MR04.jpg",
+   "bytes": 12800007,
+   "version": "v1"
   }
  ],
  "skipped": [
