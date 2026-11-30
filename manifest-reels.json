@@ -1436,6 +1436,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/9b01fc9d75cdce41c34c31ead94909baa38144ac/2026-12/reels/mn-MR09.jpg",
    "bytes": 11578967,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR10",
+   "title": "Мэдээнээс 60 минутын өмнө сануулна",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-13",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Том мэдээ гарахаас нэг цагийн өмнө, хагас цагийн өмнө Дэвтрийн Дискорд дээрх мэдээний суваг сануулна. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7f370914535c0b42a7d4dcc4b19e76b892f82e73/2026-12/reels/mn-MR10.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7f370914535c0b42a7d4dcc4b19e76b892f82e73/2026-12/reels/mn-MR10.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7f370914535c0b42a7d4dcc4b19e76b892f82e73/2026-12/reels/mn-MR10.jpg",
+   "bytes": 9994275,
+   "version": "v1"
   }
  ],
  "skipped": [
