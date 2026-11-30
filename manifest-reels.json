@@ -1456,6 +1456,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/7f370914535c0b42a7d4dcc4b19e76b892f82e73/2026-12/reels/mn-MR10.jpg",
    "bytes": 9994275,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR11",
+   "title": "Арилжааны хичээлийг монголоор үзэх",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-14",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Арилжаанд шинээр орж байгаа бол хаанаас эхлэхээ мэдэхгүй байх нь хэвийн. Дэвтрийн хичээл хэсэг монгол хэлээр алхам алхмаар заана. Бүрэн үнэгүй. Сургалтын агуулга, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a15cf7068d5bd2fedca484bc3d3be133329c1859/2026-12/reels/mn-MR11.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a15cf7068d5bd2fedca484bc3d3be133329c1859/2026-12/reels/mn-MR11.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/a15cf7068d5bd2fedca484bc3d3be133329c1859/2026-12/reels/mn-MR11.jpg",
+   "bytes": 11521327,
+   "version": "v1"
   }
  ],
  "skipped": [
