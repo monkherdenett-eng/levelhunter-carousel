@@ -1387,6 +1387,18 @@
    ]
   },
   {
+   "id": "DR05",
+   "type": "reel",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Буруу шугам зурчихаад бүгдийг нь устгах хэрэггүй. Дэвтэр дээр зурсан зургаа буцааж, дахин давтаж болно. Бүрэн үнэгүй. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c7c23ffbff24aa6655dd56547b3ee7732647101c/devterfx/2026-12/reels/DR05.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c7c23ffbff24aa6655dd56547b3ee7732647101c/devterfx/2026-12/reels/DR05.jpg",
+   "bytes": 10281143
+  },
+  {
    "id": "DC06",
    "type": "carousel",
    "date": "2026-12-22",
