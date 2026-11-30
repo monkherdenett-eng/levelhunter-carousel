@@ -1263,6 +1263,18 @@
    ]
   },
   {
+   "id": "DR01",
+   "type": "reel",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Order Block гэдэг нь хүчтэй хөдөлгөөн эхлэхийн өмнөх сүүлчийн эсрэг лаа. Үнэ тэнд эргэж ирэхэд анхаарах нэг цэг болдог ч лавтай гэсэн үг биш. Дэвтэр дээр индикатор нь автоматаар тэмдэглэнэ. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/989d3df7f9e2d6b3eb2a3637086942685f60e3fb/devterfx/2026-12/reels/DR01.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/989d3df7f9e2d6b3eb2a3637086942685f60e3fb/devterfx/2026-12/reels/DR01.jpg",
+   "bytes": 12405416
+  },
+  {
    "id": "DC02",
    "type": "carousel",
    "date": "2026-12-18",
