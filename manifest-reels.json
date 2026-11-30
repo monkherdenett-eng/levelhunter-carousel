@@ -1496,6 +1496,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/dd3ea0f817f54e3200805f2431ea012a1475b907/2026-12/reels/mn-MR12.jpg",
    "bytes": 11471481,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR13",
+   "title": "Энэ долоо хоногт юу сурснаа бичсэн үү?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-16",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Өнгөрсөн долоо хоногт юу сурснаа бичдэг үү? Дэвтэр дээр долоо хоног бүр гурван мөр, сар бүр нэг хуудас дүгнэлт бичих хэсэг бий: юу сайн болов, юу болсонгүй, гол нь юу. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/691c0bbf38258468bcba0788437d38c895c7c8b5/2026-12/reels/mn-MR13.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/691c0bbf38258468bcba0788437d38c895c7c8b5/2026-12/reels/mn-MR13.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/691c0bbf38258468bcba0788437d38c895c7c8b5/2026-12/reels/mn-MR13.jpg",
+   "bytes": 10050294,
+   "version": "v1"
   }
  ],
  "skipped": [
