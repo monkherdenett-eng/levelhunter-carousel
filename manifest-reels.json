@@ -1296,6 +1296,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/769910ed588b7e6e369fb347e468226e8d0e16d8/2026-12/reels/mn-MR02.jpg",
    "bytes": 14773794,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR03",
+   "title": "Bollinger дээд зурвас хагарлаа — зарах уу?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-06",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Үнэ Bollinger-ийн зурвасыг хагалсан нь «буцна» гэсэн үг биш. Хүчтэй тренд зурваст наалдаад явдаг. Зурвас нарийсах нь хөдөлгөөний өмнөх чимээгүй үе. Дэвтэр дээр бүрэн үнэгүй туршаад үз. Санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/72fc0b73325c8489b18c46042c85ea0c03628c4b/2026-12/reels/mn-MR03.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/72fc0b73325c8489b18c46042c85ea0c03628c4b/2026-12/reels/mn-MR03.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/72fc0b73325c8489b18c46042c85ea0c03628c4b/2026-12/reels/mn-MR03.jpg",
+   "bytes": 11256078,
+   "version": "v1"
   }
  ],
  "skipped": [
