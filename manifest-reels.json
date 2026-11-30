@@ -1756,6 +1756,26 @@
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/ec093ecd2b2f5c2f3969794e1cc58d051f2bc3d1/2026-12/reels/mn-MR25.jpg",
    "bytes": 13825068,
    "version": "v1"
+  },
+  {
+   "id": "mn-MR26",
+   "title": "Тэмдэглэлээ нөөцөлсөн үү?",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2026-12-29",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Арилжааны тэмдэглэлээ хэзээ ч нөөцөлж үзээгүй юу? Дэвтрийн тохиргооноос бүх тэмдэглэлээ нэг файлаар татаж ав. Өгөгдөл чинь чинийх. Бүрэн үнэгүй. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/5957b3908e92f17be1a6f8defea9f8088f6d11fa/2026-12/reels/mn-MR26.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/5957b3908e92f17be1a6f8defea9f8088f6d11fa/2026-12/reels/mn-MR26.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/5957b3908e92f17be1a6f8defea9f8088f6d11fa/2026-12/reels/mn-MR26.jpg",
+   "bytes": 11360263,
+   "version": "v1"
   }
  ],
  "skipped": [
