@@ -1738,6 +1738,576 @@
    "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/b78d3d8b976e72b48ee6d478db0d4199306d9310/devterfx/2026-12/reels/DR16.mp4",
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/b78d3d8b976e72b48ee6d478db0d4199306d9310/devterfx/2026-12/reels/DR16.jpg",
    "bytes": 12349942
+  },
+  {
+   "id": "DCJ01",
+   "type": "carousel",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Итгэлтэй орсон арилжаа үнэхээр илүү ашигтай гарсан уу? Дэвтэр дээр Задаргаа хэсгийн «Итгэл» таб бага, дунд, өндөр итгэлийн үр дүнг зэрэгцүүлж харуулна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ01/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ02",
+   "type": "carousel",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Шугам зурсан ч хэдэн үнэ байсныг санахгүй байна уу? Дэвтэр дээр хэвтээ шугамдаа нэрээ бичихэд үнэ нь шугам дээр өөрөө хамт гарна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ02/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ03",
+   "type": "carousel",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Үр дүнгээ найзуудтайгаа хуваалцмаар байна уу? Дэвтэр дээр хугацаагаа сонгоод үр дүнгээ мөнгөн дүнгүй, зөвхөн R ба харьцаагаар зураг болгон татна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ03/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ04",
+   "type": "carousel",
+   "date": "2027-01-05",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Тооцоолуурт win rate-ээ таамгаар бичдэг үү? Дэвтэр дээр «Миний журналаар бөглөх» товч win rate болон харьцааг чиний бодит арилжаанаас авч бөглөнө. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ04/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ05",
+   "type": "carousel",
+   "date": "2027-01-06",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Өчигдөр яагаад орсноо маргааш санахгүй байна уу? Дэвтэр дээр чартын бар дээр наалт нааж, шалтгаанаа тэнд нь бичиж үлдээнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ05/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ06",
+   "type": "carousel",
+   "date": "2027-01-07",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Шөнө цагаан дэлгэц нүдийг гялбуулдаг уу? Дэвтэр дээр дээд мөрийн өнгө сэлгэх товчоор харанхуй, гэрэлтэй горимыг нэг дарж солино. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ06/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ07",
+   "type": "carousel",
+   "date": "2027-01-08",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Арилжаа бүр чинь хэдэн R өгснийг харж байсан уу? Дэвтэр дээр Статистик хэсгийн «R-ийн тархалт» арилжаа бүрийг ≤-2R-ээс 3R+ хүртэл багана болгон харуулна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ07/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ08",
+   "type": "carousel",
+   "date": "2027-01-09",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Өсөхөөр, буурахаар аль талдаа илүү сайн арилжаалдгаа мэдэх үү? Дэвтэр дээр Задаргаа хэсгийн «Чиглэл» таб өсөхөөр, буурахаар арилжааны үр дүнг тусад нь харуулна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ08/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ09",
+   "type": "carousel",
+   "date": "2027-01-10",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Чартын гол цэг дээр юу болсныг дараа санах уу? Дэвтэр дээр гол цэг дээр сумтай тайлбар тавьж, богино үгээр бичнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ09/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ10",
+   "type": "carousel",
+   "date": "2027-01-11",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Статистикаа найздаа үзүүлмээр, гэхдээ дансны дүнгээ харуулмааргүй байна уу? Дэвтэр дээр Тохиргоо хэсгээс статистикаа мөнгөн дүнгүй, зөвхөн харьцаагаар нийтийн линкээр хуваалцаж, хүссэн үедээ цуцална. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ10/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ11",
+   "type": "carousel",
+   "date": "2027-01-12",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Аль загвараараа орсон арилжаа чамд мөнгө авчирдгийг мэдэх үү? Дэвтэр дээр Задаргаа хэсгийн «Загвар» таб түвшин давсан, ухралт, эргэлт зэрэг загвар бүрийн үр дүнг харуулна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ11/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ12",
+   "type": "carousel",
+   "date": "2027-01-13",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Чартад зурсан түвшин бүрийнхээ утгыг санаж байна уу? Дэвтэр дээр хэвтээ тасархай шугам зурж, үнийн тэнхлэг дээр нэг үгээр нэрлэнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ12/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ13",
+   "type": "carousel",
+   "date": "2027-01-14",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Ашигтай гарсан арилжааны шимтгэл хасагдаад хэд үлддэгийг харсан уу? Дэвтэр дээр шинэ арилжаа нэмэхдээ шимтгэлээ бичвэл ханшийн зөрүү, шимтгэл, гарсан үр дүн тусдаа харагдана. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ13/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ14",
+   "type": "carousel",
+   "date": "2027-01-15",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Утсаа алдсан эсвэл найзынхаа компьютер дээр нэвтэрчихсэн бол яах вэ? Дэвтэр дээр Тохиргоо хэсгээс нэг товчоор бүх төхөөрөмжөөс гарна. Тэмдэглэл, тохиргоо устахгүй. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ14/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ15",
+   "type": "carousel",
+   "date": "2027-01-16",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Түвшнийхээ үнийг үнийн тэнхлэгээс тааж байна уу? Дэвтэр дээр үнийн тэнхлэг дээр түвшний үнийг шошгоор үлдээнэ, хүсвэл өөрийн үгээр сольж болно. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ15/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ16",
+   "type": "carousel",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Зогсоолгүй арилжаанд R гарахгүй: Дэвтэр «Зогсоол бичээгүй» гэж шууд хэлнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ16/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ17",
+   "type": "carousel",
+   "date": "2027-01-18",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Буруу файл оруулчихвал Дэвтэр дээр зөвхөн файлаас орсон арилжааг бөөнөөр устгана, гараар бичсэн нь үлдэнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ17/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ18",
+   "type": "carousel",
+   "date": "2027-01-19",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр чартын хэрэгсэл бүрийн хажууд Alt товчлуур нь бичигдсэн байдаг: тренд шугам, хэвтээ шугам, Фиб гээд хурдан зурна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ18/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ19",
+   "type": "carousel",
+   "date": "2027-01-20",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Ижил setup бодит дансанд ч бага дансанд ч өөр лот гарна, учир нь Дэвтэр сонгосон дансныхаа балансаар бодно. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ19/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ20",
+   "type": "carousel",
+   "date": "2027-01-21",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Мэдээ хуудсан дээр «Удахгүй» горимд гарсан мэдээ өөрөө хасагдаж, зөвхөн удахгүй гарах мэдээ үлдэнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ20/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ21",
+   "type": "carousel",
+   "date": "2027-01-22",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "MetaTrader-ийн түүхээ нэг файлаар хоёр удаа оруулсан ч Дэвтэр тикетээр танин давхардуулахгүй. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ21/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ22",
+   "type": "carousel",
+   "date": "2027-01-23",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр чартаа гараараа зурж, скриншот авахаасаа өмнө чухал газраа тэмдэглэж болно. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ22/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ23",
+   "type": "carousel",
+   "date": "2027-01-24",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дансандаа эхлэх үлдэгдэл, зорилго тавиад Дэвтэр дээр зорилгын явцаа харна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ23/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ24",
+   "type": "carousel",
+   "date": "2027-01-25",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр дээд мөрний «Хэл сэлгэх»-ээр монгол, англи нэр томьёог хажуу хажуугаар нь сурч болно. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ24/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ25",
+   "type": "carousel",
+   "date": "2027-01-26",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр CSV оруулахад symbol, side, qty, entry_price, opened_at багана хэрэгтэй, MetaTrader-ийн volume, sl, tp, open_time нэр ч танигдана. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ25/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ26",
+   "type": "carousel",
+   "date": "2027-01-27",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр дугуйрсан оргил, ёроолыг «Нум» хэрэгслээр зурж тэмдэглэнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ26/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ27",
+   "type": "carousel",
+   "date": "2027-01-28",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр арилжаа бичихдээ орох, зогсоол, зорилтоо оруулахад эрсдэл, төлөвлөсөн харьцаа автоматаар гарна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ27/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ28",
+   "type": "carousel",
+   "date": "2027-01-29",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр ATR-аар зогсоолын зай, эрсдэлд тавих дүн, лотыг нэг дор бодож болно. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ28/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ29",
+   "type": "carousel",
+   "date": "2027-01-30",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Дэвтэр дээр хуучин стратегиа архивлавал сонгох жагсаалтад гарахгүй, түүх нь хэвээр үлдэнэ. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Коммент бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ29/8.jpg"
+   ]
+  },
+  {
+   "id": "DCJ30",
+   "type": "carousel",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "Стратеги бичиж дуусаагүй бол Дэвтэр ноорогыг нь энэ төхөөрөмжид хадгалж, дараа нь «Үргэлжлүүлэх» гэж асууна. Дэвтэр бүрэн үнэгүй, ямар ч төлбөргүй, бүртгүүлээд насан туршдаа ашиглаарай. Арилжаа эрсдэлтэй, санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/1.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/2.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/3.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/4.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/5.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/6.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/7.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/d6dd4a7242b0e95554194d413a792eb31c6c8ffe/devterfx/2027-01/c/DCJ30/8.jpg"
+   ]
   }
  ],
  "generated": "2026-11-16T15:47:53.504Z"
