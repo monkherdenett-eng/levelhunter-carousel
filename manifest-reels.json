@@ -2098,6 +2098,26 @@
    "version": "v1"
   },
   {
+   "id": "mn-MJ14",
+   "title": "Зогсоолыг орсон үнэ рүү зөө",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2027-01-15",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Самбар → Нээлттэй байрлал → «Break-even рүү зөөх» товч зогсоолыг орсон үнэ рүү нэг товшилтоор зөөнө. Байрлал нээлттэй хэвээр, үнэ буцаж ирвэл алдагдал бага гарна. Алдагдалтай байрлалд зөвшөөрөхгүй. Тоонууд жишээ. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ14.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ14.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ14.jpg",
+   "bytes": 15237452,
+   "version": "v1"
+  },
+  {
    "id": "mn-MJ15",
    "title": "Өндөр оргил, өндөр ёроол — нэрлэ",
    "section": "DEVTER ХЭРЭГСЭЛ",
@@ -2395,6 +2415,26 @@
    "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e7d34c6273c5d15e40163677c9dda3f0a2207b15/2027-01/reels/mn-MJ29.mp4",
    "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/e7d34c6273c5d15e40163677c9dda3f0a2207b15/2027-01/reels/mn-MJ29.jpg",
    "bytes": 14594253,
+   "version": "v1"
+  },
+  {
+   "id": "mn-MJ30",
+   "title": "Төлөвлөсөн сценарийг замаар зур",
+   "section": "DEVTER ХЭРЭГСЭЛ",
+   "round": 1,
+   "date": "2027-01-31",
+   "time": "19:30",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "Зүүн самбар → Дүрс → Сумтай хугархай шугам. Товшсоор олон цэгтэй зам зурж, төлөвлөсөн сценариа «хэрэв … тэгвэл …» хэлбэрээр тэмдэглэнэ. Таамаг биш, төлөвлөгөө. Тоонууд жишээ. Бүрэн үнэгүй. Санхүүгийн зөвлөгөө биш. Чат бичээд дэлгэрэнгүй мэдээлэл аваарай.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ30.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ30.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/646b22f6f69289251f54abc599189bffb82a3f85/2027-01/reels/mn-MJ30.jpg",
+   "bytes": 17991609,
    "version": "v1"
   }
  ],
