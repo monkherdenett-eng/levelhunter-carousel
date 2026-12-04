@@ -1258,6 +1258,26 @@
    "version": "v3"
   },
   {
+   "id": "mn-KN01",
+   "title": "$600 бонус авмаар байна уу?",
+   "section": "МЭДЛЭГ + БОНУС",
+   "round": 1,
+   "date": "2026-12-04",
+   "time": "12:00",
+   "ig": true,
+   "fb": true,
+   "status": "queued",
+   "type": "reel",
+   "width": 1080,
+   "height": 1920,
+   "caption": "$600 бонус авмаар байна уу? 🎁 Эхлээд FOMC гэж юу вэ, алт яагаад тэр шөнө их савладгийг энгийнээр ойлгочих.\n\nДэвтэр бүрэн үнэгүй, ямар ч төлбөргүй. Бүртгүүлээд насан туршдаа ашиглаарай.\n\n🎁 XM broker-т шинээр бүртгүүлбэл $600 хүртэлх данс цэнэглэлтийн бонус (1-р сарын 4 хүртэл). Бонусыг биш, зөвхөн ашгийг нь татна. XM broker-ийн нөхцөл үйлчилнэ. Бүртгүүлэх, бонус авах бол чат бичээрэй.\n⚠️ CFD арилжаа өндөр эрсдэлтэй: ихэнх жижиглэн данс мөнгө алддаг. Санхүүгийн зөвлөгөө биш.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c5d41902204a52fdb0159fa474be71b3da5611a9/2026-12/reels/mn-KN01.mp4",
+   "videoCdn": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c5d41902204a52fdb0159fa474be71b3da5611a9/2026-12/reels/mn-KN01.mp4",
+   "cover": "https://raw.githubusercontent.com/monkherdenett-eng/levelhunter-carousel/c5d41902204a52fdb0159fa474be71b3da5611a9/2026-12/reels/mn-KN01.jpg",
+   "bytes": 17307235,
+   "version": "v1"
+  },
+  {
    "id": "mn-MR01",
    "title": "RSI 78 — шорт орчих уу?",
    "section": "DEVTER ХЭРЭГСЭЛ",
