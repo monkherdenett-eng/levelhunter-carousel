@@ -105,6 +105,18 @@
       "cover": "https://cdn.jsdelivr.net/gh/monkherdenett-eng/levelhunter-carousel@3237880e2c09306b33f1100531c4544e0f5d8609/2026-11/reels/d30-r09/cover.jpg",
       "bytes": 4086251,
       "timeTest": "21:30 (step 12)"
+    },
+    {
+      "id": "NV05-guide",
+      "type": "reel",
+      "date": "2026-12-29",
+      "time": "21:00",
+      "ig": true,
+      "fb": true,
+      "caption": "Дэвтэр рүү яаж орох вэ? Ихэнх хүн эхний алхмаа алгасдаг 👇\n\n1. devterfx.mn дээр «Бүртгүүлэх» гэснийг дарна.\n2. XM дээр REAL данс нээнэ. Партнер код: CC39R.\n3. И-мэйлээр ирсэн Login ID-гаа Дэвтэр дээр шалгуулна.\n4. Гарч ирсэн урилгаараа Discord-д орно.\n5. Сайт руугаа буцаад «Нэвтрэх», «Discord-оор үргэлжлүүлэх» гэснийг дарна.\n\nГацвал чатаар бичээрэй, тусалъя.\n\nДэвтэр үнэгүй. XM-ийн партнер холбоосоор нээсэн данснаас бид шагнал авдаг. Арилжаа өндөр эрсдэлтэй, мөнгөө алдаж болно. Видеог AI-аар бүтээв.",
+      "videoCdn": "https://cdn.jsdelivr.net/gh/monkherdenett-eng/levelhunter-carousel@3932a5f401db9202609dda4946bd102fd76bc371/nevtreh/zaavar.mp4",
+      "cover": "https://cdn.jsdelivr.net/gh/monkherdenett-eng/levelhunter-carousel@3932a5f401db9202609dda4946bd102fd76bc371/nevtreh/zaavar.jpg",
+      "bytes": 16046456
     }
   ],
   "generated": "2026-11-11T07:07:13.052Z"
